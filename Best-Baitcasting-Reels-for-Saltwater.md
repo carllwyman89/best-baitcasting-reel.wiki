@@ -97,7 +97,7 @@ However, the reel is heavy to carry, and some reports are saying that it loosens
  
 |Pros | Cons |
 |-----|------|
-|●	Built quality and solid feel | ●	Heavy |
+|●	Built quality and solid feel | ● Heavy |
 |●	Smooth drag system | ●	May loosen up after some use |
 |●	Anti-reverse handle ||
 |●	Extra corrosion resistance ||
@@ -106,7 +106,7 @@ However, the reel is heavy to carry, and some reports are saying that it loosens
 |●	Affordable ||
 
 **2.	Shimano Curado I Reels – Best Product for Low Profile Design**
- 
+
 When it comes to baitcasting reels with a sleek and low-profile design, the Shimano Curado tops the list. It helps reduce vibration and improve smooth retrieving or casting all throughout. 
 
 The Shimano Curado is another high-performing baitcasting reel with a varying gear ratio to give fishers some options depending on what method they use for fishing. With a 5+1 bearing system, this high-quality fishing reel offers an amazingly smooth reel performance even during pressure. The HEG design improves leverage and power while eliminating drivetrain flex. 
@@ -115,7 +115,7 @@ Although, this model is not suitable for those with the restricted budget due to
 
 |Pros | Cons |
 |-----|------|
-|●	Sleek and low-profile design | ●	Quite terrible quality when not used often |
+|●	Sleek and low-profile design | ● Quite terrible quality when not used often |
 |●	Quality/lasting components | ●	Pricey |
 |●	Ultra-light ||
 |●	Minimizes vibration ||
@@ -123,48 +123,62 @@ Although, this model is not suitable for those with the restricted budget due to
 |●	Both sides of bearings have shields to prevent sand and salt from meddling with the rotation ||
 |●	Offers an easy and satisfying fishing experience ||	 
  
-
-3.	Shimano Saragosa SW Reels – Best Product for Functionality 
+**3.	Shimano Saragosa SW Reels – Best Product for Functionality**
  
 Of course, we want to make the best use of our hard-earned dollars as possible especially when it comes to big investments like baitcasting reels, and you'll never go wrong with Shimano Saragosa. That's an assurance! 
-This reel includes six models that fit any anglers, ranging in size from 5000 to 25000 reels. It sets forth their X-Tough Drag and X-Ship technologies to further strengthen the gears while providing fishers the resistant needed for mighty tuna and sailfish. With five ball bearings that are built from stainless steel, drag smoothness is not a problem anymore! 
-Shimano is no doubt a good investment to make, but its high price may hinder you from owning one that you can use for your next boat adventure. 
-Pros	Cons
-●	Well-designed and well-made 
-●	Smooth
-●	Waterproof drag 
-●	Ergonomic handle grips 
-●	Available in different sizes 
-●	Can handle the most demanding conditions and species with pure power and elegance 	●	Expensive 
 
-4.	Shimano Calcutta B Round Reel – Best Product for Quality and Reliable Construction 
+This reel includes six models that fit any anglers, ranging in size from 5000 to 25000 reels. It sets forth their X-Tough Drag and X-Ship technologies to further strengthen the gears while providing fishers the resistant needed for mighty tuna and sailfish. With five ball bearings that are built from stainless steel, drag smoothness is not a problem anymore! 
+
+Shimano is no doubt a good investment to make, but its high price may hinder you from owning one that you can use for your next boat adventure. 
+
+|Pros | Cons |
+|-----|------|
+|●	Well-designed and well-made |●	Expensive |
+|●	Smooth ||
+|●	Waterproof drag ||
+|●	Ergonomic handle grips ||
+|●	Available in different sizes ||
+|●	Can handle the most demanding conditions and species with pure power and elegance ||
+
+**4.	Shimano Calcutta B Round Reel – Best Product for Quality and Reliable Construction**
  
 If you're in the market for a dependable and quality baitcasting reel, then the Shimano Calcutta is what you need. It boasts cold-forged aluminum for the spool, frame, and side plates. 
+
 This one is one of the sought-after conventional bait casters in the market, and its B series have added unique reel technology to enhance your saltwater bait caster better. The lightweight round reel is such a good option for those who spend more time on the water. Its casting is very low on noise and smooth, which makes it an excellent fishing rod for fishing enthusiasts.
+
 With all the outstanding features, the Shimano Calcutta is high in price. In some case, you might experience backlashes casting with its brake system especially if you're still new to it. 
-Pros	Cons
-●	Gold anodized aluminum construction
-●	Has 3+1 bearings 
-●	Has audible line clicker 
-●	Includes VBS centrifugal braking systems to keep the pressure on the spool all through the cast 
-●	Offers excellent gripping and handling power in every fishing situation 
-●	Good value 	●	Expensive 
-●	A bit tendency of backlashes 
 
-5.	Penn Spinfisher V Spinning Reel – Best Product for Watertight, Durable Design and Versatility 
+|Pros | Cons |
+|-----|------|
+|●	Gold anodized aluminum construction |●	Expensive |
+|●	Has 3+1 bearings ||
+|●	Has audible line clicker || 
+|●	Includes VBS centrifugal braking systems to keep the pressure on the spool all through the cast ||
+|●	Offers excellent gripping and handling power in every fishing situation ||
+|●	Good value ||
+|●	A bit tendency of backlashes ||
+
+**5.	Penn Spinfisher V Spinning Reel – Best Product for Watertight, Durable Design and Versatility**
  
-What makes Penn Spinfisher one of the most popular bait casters out there is its durability and versatility, not to mention it is waterproof in design. This means you can use the reel in any of your fishing activity, including saltwater. 
+What makes Penn Spinfisher one of the most popular bait casters out there is its durability and versatility, not to mention it is waterproof in design. This means you can use the reel in any of your fishing activity, including saltwater.
+ 
 Penn Spinfisher comes with six seals that help prevent water from getting into the drag systems and gear. Thanks to the five stainless steel bearings, you can assure a smooth performance all throughout. There are three HT-100 drag washers to support the bearings for a smooth drag, plus the Techno-balanced rotor and instant anti-reverse makes this product stand out from the rest. 
-On the contrary side, Penn Spinfisher may disappoint you with its poor-quality control as it doesn't turn smoothly. 
-Pros	Cons
-●	Full metal and watertight frame construction 
-●	Durable and versatile 
-●	Great lightweight reel 
-●	Offers smooth reeling and extreme drag range movement 
-●	Can be able to handle even the most laborious saltwater works 
-●	Features super line spool with convenient line capacity rings 	●	Poor quality control 
 
-Final Verdict 
-For those who love fishing whether from jetties, bridges, inshore marshes, or everywhere else, our top picks of the best baitcasting reels prove to be an incredible companion. Though, I'd prefer the Penn Battle II baitcasting reel more because it features durable and reliable construction, plus it gives a smooth performance. Above all, it is budget-friendly and makes my casting a lot more fun and enjoyable. 
+On the contrary side, Penn Spinfisher may disappoint you with its poor-quality control as it doesn't turn smoothly.
+
+|Pros | Cons |
+|-----|------|
+|●	Full metal and watertight frame construction |●	Poor quality control |
+|●	Durable and versatile ||
+|●	Great lightweight reel ||
+|●	Offers smooth reeling and extreme drag range movement ||
+|●	Can be able to handle even the most laborious saltwater works ||
+|●	Features super line spool with convenient line capacity rings ||	
+
+# Final Verdict
+ 
+For those who love fishing whether from jetties, bridges, inshore marshes, or everywhere else, our top picks of the best baitcasting reels prove to be an incredible companion. Though, I'd prefer the **Penn Battle II baitcasting** reel more because it features durable and reliable construction, plus it gives a smooth performance. Above all, it is budget-friendly and makes my casting a lot more fun and enjoyable. 
+
 Indeed, best baitcasting reels for saltwater is what you need for an extraordinary fishing adventure, alone or with your loved ones!
+
 So, what's your favorite product? Did you enjoy our reviews of the best baitcasting reels for saltwater? Kindly leave us a comment below! 
