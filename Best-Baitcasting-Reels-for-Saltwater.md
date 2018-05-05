@@ -88,7 +88,7 @@ If you are able to understand the vital factors and these tips, it will be a lot
 Here are the reviews of the products that are considered to be the best ones available in the market today. Let’s get started!
 
 **1.	Penn Battle II Spinning Fishing Reel**
- 
+ ![Best Baitcasting Reels for Saltwater](https://images-na.ssl-images-amazon.com/images/I/81U4UPymXRL._SL1500_.jpg)
 One of the many things I love (and undoubtedly those who've already tried this reel) about Penn Battle II is that it can keep its price point low while still being a quality reel. 
 
 Local charter captain and weekend angler buffs alike will surely attract with the quality and light construction of this reel. The drag is incredibly smooth and doesn't skip or catch, not to mention the instant anti-reverse immediately drags without any evidence of slippage. Another thing you'll love about this reel is the handle - very comfortable and soft. 
